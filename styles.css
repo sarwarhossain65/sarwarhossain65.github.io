@@ -1,0 +1,329 @@
+/* Sarwar Hossain — Portfolio
+   Palette: warm cream background, deep espresso brown text,
+   sage green / teal accent. */
+
+:root {
+  --cream: #faf6ef;
+  --cream-dark: #f1e9db;
+  --espresso: #3b2a1e;
+  --espresso-light: #5d4632;
+  --sage: #5a7d6a;
+  --sage-dark: #456355;
+  --teal: #2f6f6a;
+  --white: #ffffff;
+  --muted: #6f5d4d;
+  --border: #e3d8c4;
+  --radius: 12px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  background: var(--cream);
+  color: var(--espresso);
+  line-height: 1.65;
+  font-size: 1rem;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+a { color: var(--teal); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* ---------- Header & nav ---------- */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(250, 246, 239, 0.97);
+  border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 60px;
+}
+
+.brand {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--espresso);
+}
+.brand:hover { text-decoration: none; color: var(--teal); }
+
+.main-nav {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+.main-nav a {
+  color: var(--espresso-light);
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0.35rem 0;
+}
+.main-nav a:hover { color: var(--teal); text-decoration: none; }
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--espresso);
+  font-size: 1.25rem;
+  line-height: 1;
+  padding: 0.4rem 0.65rem;
+  cursor: pointer;
+}
+
+/* ---------- Sections ---------- */
+
+.section { padding: 3.5rem 0; }
+.section-alt { background: var(--cream-dark); }
+
+h1, h2, h3 { line-height: 1.25; color: var(--espresso); }
+
+h2 {
+  font-size: 1.75rem;
+  margin: 0 0 1.25rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 3px solid var(--sage);
+  display: inline-block;
+}
+
+h3 { font-size: 1.15rem; margin: 0 0 0.25rem; }
+
+/* ---------- Hero ---------- */
+
+.hero {
+  padding: 3.5rem 0 3rem;
+  background: linear-gradient(180deg, var(--cream) 0%, var(--cream-dark) 100%);
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.hero-text { flex: 1 1 60%; }
+.hero-photo { flex: 0 0 300px; }
+
+.hero-photo img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid var(--sage);
+  box-shadow: 0 8px 24px rgba(59, 42, 30, 0.18);
+  margin: 0 auto;
+}
+
+.hero-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--sage);
+  margin: 0 0 0.5rem;
+}
+
+.hero h1 { font-size: 2.75rem; margin: 0 0 0.5rem; }
+
+.hero-headline {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--espresso-light);
+  margin: 0 0 0.25rem;
+}
+
+.hero-location { color: var(--muted); margin: 0 0 1rem; }
+.hero-intro { font-size: 1.05rem; margin: 0 0 1.5rem; }
+
+.hero-links { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+
+.btn {
+  display: inline-block;
+  padding: 0.65rem 1.4rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  border: 2px solid var(--teal);
+}
+.btn:hover { text-decoration: none; }
+.btn-primary { background: var(--teal); color: var(--white); }
+.btn-primary:hover { background: var(--sage-dark); border-color: var(--sage-dark); }
+.btn-outline { background: transparent; color: var(--teal); }
+.btn-outline:hover { background: var(--teal); color: var(--white); }
+
+.hero-contacts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  font-size: 0.95rem;
+}
+
+/* ---------- Timeline ---------- */
+
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 1.5rem;
+  border-left: 3px solid var(--sage);
+}
+
+.timeline-item { margin-bottom: 2rem; position: relative; }
+.timeline-item:last-child { margin-bottom: 0; }
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -1.5rem;
+  top: 0.35rem;
+  width: 0.85rem;
+  height: 0.85rem;
+  margin-left: -0.42rem;
+  background: var(--sage);
+  border: 2px solid var(--cream);
+  border-radius: 50%;
+}
+
+.timeline-date {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--teal);
+  margin-bottom: 0.25rem;
+}
+.timeline-org { color: var(--muted); margin: 0 0 0.5rem; font-style: italic; }
+.timeline-item p:last-child { margin: 0; }
+
+/* ---------- Training tags ---------- */
+
+.tags {
+  list-style: none;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+.tags li {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--sage);
+  border-radius: 999px;
+  padding: 0.4rem 0.9rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--espresso-light);
+}
+
+/* ---------- Barista gallery ---------- */
+
+.champion { margin: 0 0 1rem; }
+.champion-badge {
+  display: inline-block;
+  background: var(--sage);
+  color: var(--white);
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.04em;
+  padding: 0.5rem 1.1rem;
+  border-radius: 999px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.gallery-item { margin: 0; }
+.gallery-item img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius);
+  display: block;
+}
+.gallery-item figcaption {
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-top: 0.5rem;
+}
+
+/* ---------- Education ---------- */
+
+.edu-list { list-style: none; margin: 0 0 1.5rem; padding: 0; }
+.edu-list li { margin-bottom: 1rem; }
+.edu-list p { margin: 0; color: var(--muted); }
+
+.languages-heading { margin-top: 0; }
+
+/* ---------- Contact ---------- */
+
+.contact-list { list-style: none; margin: 0; padding: 0; }
+.contact-list li { margin-bottom: 0.6rem; font-size: 1.05rem; }
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  background: var(--espresso);
+  color: #e9dfd2;
+  padding: 1.5rem 0;
+  text-align: center;
+  font-size: 0.9rem;
+}
+.site-footer p { margin: 0; }
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 720px) {
+  .hero-inner { flex-direction: column-reverse; text-align: center; gap: 1.5rem; }
+  .hero-photo { flex-basis: auto; }
+  .hero-photo img { width: 200px; height: 200px; }
+  .hero h1 { font-size: 2.1rem; }
+  .hero-links, .hero-contacts { justify-content: center; }
+  .gallery { grid-template-columns: repeat(2, 1fr); }
+
+  .menu-toggle { display: block; }
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    background: var(--cream);
+    border-bottom: 1px solid var(--border);
+    flex-direction: column;
+    gap: 0;
+    padding: 0.5rem 1.25rem 1rem;
+  }
+  .main-nav.open { display: flex; }
+  .main-nav a { padding: 0.6rem 0; border-top: 1px solid var(--border); }
+  .main-nav a:first-child { border-top: none; }
+}
+
+@media (max-width: 420px) {
+  .gallery { grid-template-columns: 1fr; }
+  .section { padding: 2.5rem 0; }
+}
