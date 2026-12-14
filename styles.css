@@ -461,3 +461,37 @@ a.contact-card:hover {
 .hero-badge-coffee { top: 6px; right: 18px; }
 .hero-badge-care { bottom: 14px; left: 2px; }
 .hero-badge-grad { bottom: 2px; right: 34px; }
+
+/* Education layout with graduation photo */
+.edu-layout {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+.edu-photo {
+  flex: 0 0 300px;
+  margin: 0;
+  background: #fffdf8;
+  border: 1px solid #e8ddc9;
+  border-radius: 18px;
+  padding: 12px 12px 8px;
+  box-shadow: 0 10px 26px rgba(90, 70, 40, 0.14);
+  transform: rotate(-1.5deg);
+}
+.edu-photo img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  display: block;
+}
+.edu-photo figcaption {
+  text-align: center;
+  font-size: 0.92rem;
+  font-weight: 600;
+  padding: 0.6rem 0.2rem 0.3rem;
+}
+.edu-main { flex: 1 1 auto; min-width: 0; }
+@media (max-width: 720px) {
+  .edu-layout { flex-direction: column; }
+  .edu-photo { flex-basis: auto; max-width: 320px; margin: 0 auto; }
+}
