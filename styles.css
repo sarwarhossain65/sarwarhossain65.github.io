@@ -552,3 +552,14 @@ a.contact-card:hover {
 .hero-badge-coffee { top: 30px; right: 34px; }
 .hero-badge-care { bottom: 42px; left: 26px; }
 .hero-badge-grad { bottom: 30px; right: 52px; }
+
+/* Contact brand logos */
+.contact-logo {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+}
+.contact-logo svg { width: 52px; height: 52px; display: block; }
