@@ -495,3 +495,22 @@ a.contact-card:hover {
   .edu-layout { flex-direction: column; }
   .edu-photo { flex-basis: auto; max-width: 320px; margin: 0 auto; }
 }
+
+/* Transparent PNG cutouts */
+.hero-photo img {
+  width: 290px;
+  height: auto;
+  max-height: 340px;
+  object-fit: contain;
+  border-radius: 0;
+  border: none;
+  box-shadow: none;
+  filter: drop-shadow(0 16px 22px rgba(59, 42, 30, 0.35));
+}
+.edu-photo {
+  background: linear-gradient(160deg, #f6ecdb 0%, #e6efe2 100%);
+}
+.edu-photo img {
+  border-radius: 0;
+  filter: drop-shadow(0 12px 18px rgba(59, 42, 30, 0.3));
+}
