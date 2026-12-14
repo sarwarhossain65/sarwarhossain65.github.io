@@ -547,3 +547,8 @@ a.contact-card:hover {
 @media (max-width: 720px) {
   .hero-photo { width: 300px; height: 340px; flex-basis: 300px; margin: 0 auto; }
 }
+
+/* Keep hero badges fully inside the blob */
+.hero-badge-coffee { top: 30px; right: 34px; }
+.hero-badge-care { bottom: 42px; left: 26px; }
+.hero-badge-grad { bottom: 30px; right: 52px; }
