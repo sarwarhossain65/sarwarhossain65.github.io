@@ -360,3 +360,52 @@ h3 { font-size: 1.15rem; margin: 0 0 0.25rem; }
 .training-card h3 { margin: 0 0 0.5rem; font-size: 1.05rem; }
 .training-card ul { margin: 0; padding-left: 1.1rem; }
 .training-card li { margin-bottom: 0.35rem; font-size: 0.92rem; line-height: 1.45; }
+
+/* Contact cards */
+.contact-intro { font-size: 1.08rem; margin-bottom: 1.5rem; }
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.25rem;
+}
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.3rem;
+  background: linear-gradient(145deg, #fffdf8, #f6ecdb);
+  border: 1px solid #e8ddc9;
+  border-radius: 18px;
+  padding: 1.4rem;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 2px 10px rgba(90, 70, 40, 0.07);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+a.contact-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(90, 70, 40, 0.15);
+}
+.contact-emoji {
+  font-size: 2.1rem;
+  line-height: 1;
+  background: #fff;
+  border: 1px solid #eee0c8;
+  border-radius: 50%;
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+}
+.contact-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.65;
+}
+.contact-value { font-size: 1.02rem; font-weight: 600; word-break: break-word; }
+.contact-action { font-size: 0.9rem; opacity: 0.75; }
+.contact-note { margin-top: 1.5rem; font-size: 1.02rem; text-align: center; }
