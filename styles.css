@@ -514,3 +514,7 @@ a.contact-card:hover {
   border-radius: 0;
   filter: drop-shadow(0 12px 18px rgba(59, 42, 30, 0.3));
 }
+
+/* Education photo: original with background */
+.edu-photo { background: #fffdf8; }
+.edu-photo img { border-radius: 12px; filter: none; }
